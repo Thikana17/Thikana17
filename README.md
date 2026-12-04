@@ -1,6 +1,6 @@
  
 
-![Bannière](https://capsule-render.vercel.app/api?type=waving&color=0078D4&height=200&section=header&text=Data%20Analyst&fontSize=50&fontAlignY=40&animation=twinkling)
+![Bannière](https://capsule-render.vercel.app/api?type=waving&color=0078D4&height=200&section=header&text=Développeuse%20Data%20et%20IA&fontSize=50&fontAlignY=40&animation=twinkling)
 
 
 
